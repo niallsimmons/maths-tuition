@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Niall Simmons — Maths Tuition, KS3–KS5</title>
+<title>Niall Simmons | Maths Tuition, KS3–KS5</title>
 <meta name="description" content="Online and in-person maths tuition for KS3, KS4 and KS5 with a QTS-qualified, DBS-checked teacher.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@
 
   header.hero {
     background-image: repeating-linear-gradient(var(--paper-line) 0 1px, transparent 1px 40px);
-    padding: 72px 0 56px;
+    padding: 52px 0 40px;
     border-bottom: 1px solid var(--paper-line);
   }
   .hero-inner { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
@@ -43,32 +43,35 @@
   .hero h1 { font-size: 2.6rem; font-weight: 700; line-height: 1.15; }
   .hero p.tagline { font-size: 1.15rem; color: var(--ink-soft); margin-top: 14px; max-width: 480px; }
   .badges { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
-  .badge { background: var(--green-tint); color: var(--green); border: 1px solid #cfe4d8; font-size: 0.85rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; }
+  .badge { font-size: 0.85rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; }
+  .badge-green { background: var(--green-tint); color: var(--green); border: 1px solid #cfe4d8; }
+  .badge-red { background: var(--red-tint); color: var(--red); border: 1px solid #f0d3ce; }
+  .badge-ink { background: #E7EBF1; color: var(--ink); border: 1px solid #d5dbe6; }
   .cta { display: inline-block; margin-top: 28px; background: var(--ink); color: var(--paper); font-weight: 600; padding: 12px 26px; border-radius: 4px; text-decoration: none; }
   .cta:hover { background: var(--red); }
 
-  .worked-example { flex: 0 0 260px; position: relative; }
+  .worked-example { flex: 0 0 300px; position: relative; }
   .worked-example svg { width: 100%; height: auto; }
 
-  section { padding: 56px 0; border-bottom: 1px solid var(--paper-line); }
+  section { padding: 40px 0; border-bottom: 1px solid var(--paper-line); }
   section:last-of-type { border-bottom: none; }
   .section-label { text-transform: uppercase; letter-spacing: 2px; font-size: 0.75rem; color: var(--red); font-weight: 600; margin-bottom: 10px; }
-  h2 { font-size: 1.8rem; font-weight: 600; margin-bottom: 20px; }
+  h2 { font-size: 1.8rem; font-weight: 600; margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+  h2::before { content: ""; display: inline-block; width: 8px; height: 8px; background: var(--red); border-radius: 2px; }
 
-  .about-grid { display: flex; gap: 40px; flex-wrap: wrap; }
+  .about-grid { display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-start; }
   .about-text { flex: 1 1 460px; }
   .about-text p { margin: 0 0 14px; color: var(--ink-soft); }
-  .credentials { flex: 1 1 260px; background: #fff; border: 1px solid var(--paper-line); border-radius: 8px; padding: 24px; }
-  .credentials h3 { font-size: 1.05rem; margin-bottom: 14px; }
-  .credentials ul { list-style: none; margin: 0; padding: 0; }
-  .credentials li { display: flex; gap: 10px; padding: 8px 0; border-top: 1px solid var(--paper-line); font-size: 0.92rem; color: var(--ink-soft); }
-  .credentials li:first-child { border-top: none; }
+  .credentials { flex: 1 1 260px; }
+  .credentials h3 { font-size: 1.05rem; margin-bottom: 14px; color: var(--green); }
+  .credentials ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .credentials li { display: flex; gap: 10px; align-items: flex-start; background: #fff; border: 1px solid var(--paper-line); border-top: 3px solid var(--green); border-radius: 0 0 8px 8px; padding: 12px 14px; font-size: 0.9rem; color: var(--ink-soft); }
   .tick { color: var(--green); font-weight: 700; }
 
   .how-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
-  .how-item { background: #fff; border: 1px solid var(--paper-line); border-radius: 8px; padding: 20px; }
-  .how-item .num { font-family: 'IBM Plex Mono', monospace; color: var(--red); font-size: 0.85rem; }
-  .how-item h4 { font-family: 'Fraunces', serif; font-size: 1.05rem; margin: 8px 0 8px; font-weight: 600; }
+  .how-item { background: #fff; border: 1px solid var(--paper-line); border-top: 4px solid var(--red); border-radius: 0 0 8px 8px; padding: 20px; }
+  .how-item .num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; background: var(--red-tint); color: var(--red); font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; border-radius: 50%; }
+  .how-item h4 { font-family: 'Fraunces', serif; font-size: 1.05rem; margin: 10px 0 8px; font-weight: 600; }
   .how-item p { margin: 0; color: var(--ink-soft); font-size: 0.92rem; }
 
   table.pricing { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--paper-line); border-radius: 8px; overflow: hidden; }
@@ -76,14 +79,19 @@
   table.pricing thead th { background: var(--ink); color: var(--paper); font-family: 'Inter', sans-serif; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
   table.pricing tbody tr:nth-child(odd) { background: #FAF8F4; }
   table.pricing td.level { font-family: 'Inter', sans-serif; font-weight: 500; }
+  table.pricing td:not(.level) { color: var(--green); font-weight: 500; }
   .price-notes { margin-top: 18px; }
   .price-notes li { color: var(--ink-soft); margin-bottom: 6px; }
 
   .contact-grid { display: flex; gap: 40px; flex-wrap: wrap; }
   .contact-details { flex: 1 1 260px; }
   .contact-details a { color: var(--ink); }
-  .contact-details .row { margin-bottom: 10px; font-size: 0.95rem; }
-  .contact-form { flex: 1 1 340px; background: #fff; border: 1px solid var(--paper-line); border-radius: 8px; padding: 24px; }
+  .contact-details .row { margin-bottom: 12px; font-size: 0.95rem; display: flex; align-items: center; gap: 12px; }
+  .icon-circle { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0; font-size: 0.9rem; }
+  .icon-circle.g { background: var(--green-tint); color: var(--green); }
+  .icon-circle.r { background: var(--red-tint); color: var(--red); }
+  .icon-circle.i { background: #E7EBF1; color: var(--ink); }
+  .contact-form { flex: 1 1 340px; background: #fff; border: 1px solid var(--paper-line); border-top: 4px solid var(--ink); border-radius: 0 0 8px 8px; padding: 24px; }
   .contact-form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 14px 0 6px; }
   .contact-form label:first-child { margin-top: 0; }
   .contact-form input, .contact-form select, .contact-form textarea {
@@ -95,7 +103,7 @@
   }
   .contact-form button:hover { background: #963026; }
 
-  footer { padding: 32px 0 56px; text-align: center; color: var(--ink-soft); font-size: 0.85rem; }
+  footer { padding: 32px 0 56px; text-align: center; color: var(--ink-soft); font-size: 0.85rem; border-top: 3px solid var(--ink); }
 
   @media (max-width: 600px) {
     .hero h1 { font-size: 2rem; }
@@ -112,19 +120,23 @@
       <h1>Where maths<br>makes sense.</h1>
       <p class="tagline">One-to-one tuition from a qualified secondary maths teacher, online or in person.</p>
       <div class="badges">
-        <span class="badge">QTS qualified</span>
-        <span class="badge">Enhanced DBS checked</span>
-        <span class="badge">Online &amp; in person</span>
+        <span class="badge badge-green">QTS qualified</span>
+        <span class="badge badge-red">Enhanced DBS checked</span>
+        <span class="badge badge-ink">Online &amp; in person</span>
       </div>
       <a class="cta" href="#contact">Get in touch</a>
     </div>
     <div class="worked-example" aria-hidden="true">
-      <svg viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg">
-        <text x="10" y="40" font-family="IBM Plex Mono, monospace" font-size="20" fill="#1D2B45">2x + 5 = 17</text>
-        <text x="10" y="75" font-family="IBM Plex Mono, monospace" font-size="20" fill="#1D2B45">2x = 12</text>
-        <text x="10" y="110" font-family="IBM Plex Mono, monospace" font-size="20" fill="#1D2B45">x = 6</text>
-        <path d="M140 95 L160 118 L200 78" stroke="#2F6F4E" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-4 160 98)"/>
-        <text x="30" y="165" font-family="Caveat, cursive" font-size="30" fill="#B23A2E" transform="rotate(-4 100 160)">sorted!</text>
+      <svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="180,200 90,120 170,30 260,110" fill="#EFF2EE" stroke="#1D2B45" stroke-width="2"/>
+        <polygon points="90,200 180,200 180,290 90,290" fill="#FBEAE7" stroke="#B23A2E" stroke-width="2"/>
+        <polygon points="90,200 90,120 10,120 10,200" fill="#EAF2ED" stroke="#2F6F4E" stroke-width="2"/>
+        <polygon points="90,200 180,200 90,120" fill="#FBF8F2" stroke="#1D2B45" stroke-width="2.5"/>
+        <path d="M90,188 L102,188 L102,200" fill="none" stroke="#1D2B45" stroke-width="2"/>
+        <text x="128" y="230" font-family="IBM Plex Mono, monospace" font-size="17" fill="#B23A2E" text-anchor="middle">a&#178;</text>
+        <text x="45" y="165" font-family="IBM Plex Mono, monospace" font-size="17" fill="#2F6F4E" text-anchor="middle">b&#178;</text>
+        <text x="175" y="120" font-family="IBM Plex Mono, monospace" font-size="17" fill="#1D2B45" text-anchor="middle">c&#178;</text>
+        <text x="150" y="325" font-family="Caveat, cursive" font-size="32" fill="#1D2B45" text-anchor="middle" transform="rotate(-5 150 325)">a&#178; + b&#178; = c&#178;</text>
       </svg>
     </div>
   </div>
@@ -135,9 +147,9 @@
     <div class="about-text">
       <div class="section-label">About</div>
       <h2>A bit about me</h2>
-      <p>I'm Niall, a Manchester-based maths teacher with a Physics BSc and a PGCE in Secondary Mathematics from the University of Manchester. I spent three years teaching maths across KS3&ndash;KS5, including A-Level Mechanics.</p>
-      <p>At my last school I was Maths Excellence Coordinator, running a programme to help talented students from underrepresented backgrounds progress towards top universities. I've also worked behind the scenes in education technology, building the maths GCSE content for a leading UK revision platform, and I currently work as a curriculum expert, mapping maths curricula across the UK and Canada for a global education company.</p>
-      <p>All of that experience feeds into how I tutor: I'm just as invested in a student going from a struggling grade to a passing one as I am in getting a top grade even higher &mdash; every student deserves to feel like maths makes sense.</p>
+      <p>I'm Niall, a current secondary maths teacher with a Physics BSc and a PGCE in Secondary Mathematics from the University of Manchester. I've spent several years teaching maths across KS3&ndash;KS5, including A-Level Mechanics.</p>
+      <p>At my last school I was Maths Excellence Coordinator, running a programme to help talented students from underrepresented backgrounds progress towards top universities. I've also worked behind the scenes in education technology, building GCSE content for <a href="https://www.atomlearning.com/" style="color: var(--ink);">Atom GCSE</a>, and I've just finished an international project mapping maths curricula across the UK and Canada for a global education company. That work has given me a deep, up-to-date expertise in the UK curriculum.</p>
+      <p>I've been tutoring for 8 years now, with a track record of getting students to the grades they're aiming for. All of that experience feeds into how I tutor: I focus on getting each student to the grade they're capable of, whether that's building confidence from the basics or pushing an already strong grade higher. Every student deserves to feel like maths makes sense.</p>
     </div>
     <div class="credentials">
       <h3>Credentials</h3>
@@ -146,7 +158,8 @@
         <li><span class="tick">&#10003;</span> PGCE, Secondary Mathematics &ndash; University of Manchester</li>
         <li><span class="tick">&#10003;</span> BSc (Hons) Physics &ndash; University of Manchester</li>
         <li><span class="tick">&#10003;</span> Enhanced DBS check held</li>
-        <li><span class="tick">&#10003;</span> 3 years' classroom teaching, KS3&ndash;KS5</li>
+        <li><span class="tick">&#10003;</span> Several years' classroom teaching, KS3&ndash;KS5</li>
+        <li><span class="tick">&#10003;</span> 8 years' tutoring experience</li>
       </ul>
     </div>
   </div>
@@ -206,7 +219,7 @@
     </table>
     <ul class="price-notes">
       <li><strong>Twice-weekly bundle:</strong> book two sessions a week and save £10 off the combined total.</li>
-      <li><strong>Exam prep:</strong> closer to GCSEs, I run additional exam-preparation sessions &mdash; get in touch nearer the time for dates.</li>
+      <li><strong>Exam prep:</strong> closer to GCSEs, I run additional exam-preparation sessions. Get in touch nearer the time for dates.</li>
     </ul>
   </div>
 </section>
@@ -217,9 +230,9 @@
       <div class="section-label">Contact</div>
       <h2>Get in touch</h2>
       <p style="color: var(--ink-soft); margin-top: 0;">Send a message and I'll get back to you to arrange a diagnostic first lesson.</p>
-      <div class="row">&#9993; <a href="mailto:niall.simmons1@gmail.com">niall.simmons1@gmail.com</a></div>
-      <div class="row">&#9742; <a href="tel:+447810767679">(+44) 7810 767679</a></div>
-      <div class="row">Surbiton, London &middot; online UK-wide</div>
+      <div class="row"><span class="icon-circle g">&#9993;</span> <a href="mailto:niall.simmons1@gmail.com">niall.simmons1@gmail.com</a></div>
+      <div class="row"><span class="icon-circle r">&#9742;</span> <a href="tel:+447810767679">(+44) 7810 767679</a></div>
+      <div class="row"><span class="icon-circle i">&#128205;</span> Surbiton, London &middot; Online UK-wide</div>
     </div>
     <form class="contact-form" id="enquiry-form">
       <label for="name">Your name</label>
